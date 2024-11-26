@@ -1,7 +1,7 @@
 # 1. Introducción
 
 En este seminario trabajaremos principalmente con la Traducción Automática Neuronal (TAN) y pero se introducirán los  grandes modelos de lenguaje generativos (LLMS) para la traducción. Sobre el título, puede resultar redundante que contenga “traducción automática neuronal” e “inteligencia artificial”, ya que los sistemas TAN son, en sí, sistemas que utilizan técnicas de inteligencia artificial.
-Se trata de un seminario de 12 horas: con una sesión presencial de 4 horas presenciales y cuatro sesiones en línea de 2 horas. Las sesiones contendrán conceptos teóricos y también demostraciones prácticas. Los asistentes que lo deseen podrán replicar las acciones posteriormente y realizar ejercicios adicionales. Todos los materiales y ejercicios estarán disponibles en una web.
+Se trata de un seminario de 14 horas: con una sesión presencial de 4 horas presenciales y cuatro sesiones en línea de 2 horas. Las sesiones contendrán conceptos teóricos y también demostraciones prácticas. Los asistentes que lo deseen podrán replicar las acciones posteriormente y realizar ejercicios adicionales. Todos los materiales y ejercicios estarán disponibles en una web.
 
 # 2. Sesiones y temario
 
