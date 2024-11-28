@@ -14,6 +14,7 @@ El seminario constará de las siguientes sesiones, con los temas que se detallan
 * Introducción al uso del terminal de Linux
 * Modelos de traducción automática neuronal libres
 * Toolkits de entrenamiento y uso de motores de traducción automática neuronal
+* El proyecto MTUOC
 
 **Sesión 2 (2 horas, en línea). Corpus paralelos y comparables**
 
