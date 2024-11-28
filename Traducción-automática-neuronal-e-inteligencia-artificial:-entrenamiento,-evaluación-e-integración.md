@@ -12,8 +12,8 @@ El seminario constará de las siguientes sesiones, con los temas que se detallan
 * Traducción automática neuronal e inteligencia artificial: principios teóricos
 * Experimentos con word embeddings y sentence embeddings
 * Introducción al uso del terminal de Linux
-* Modelos de traducción automática neuronal libres
 * Toolkits de entrenamiento y uso de motores de traducción automática neuronal
+* Modelos de traducción automática neuronal libres
 * El proyecto MTUOC
 
 **Sesión 2 (2 horas, en línea). Corpus paralelos y comparables**
