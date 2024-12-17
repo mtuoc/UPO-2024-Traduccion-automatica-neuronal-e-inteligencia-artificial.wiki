@@ -1,3 +1,2 @@
 [Introducción al seminario](https://github.com/mtuoc/UPO-2024-Traduccion-automatica-neuronal-e-inteligencia-artificial/wiki/Traducci%C3%B3n-autom%C3%A1tica-neuronal-e-inteligencia-artificial:-entrenamiento,-evaluaci%C3%B3n-e-integraci%C3%B3n)
-
 [Sesión 1.  Introducción a la inteligencia artificial para la traducción](https://github.com/mtuoc/UPO-2024-Traduccion-automatica-neuronal-e-inteligencia-artificial/wiki/Sesi%C3%B3n-1.--Introducci%C3%B3n-a-la-inteligencia-artificial-para-la-traducci%C3%B3n)
