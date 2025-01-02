@@ -1,0 +1,9 @@
+
+* Corpus paralelos disponibles
+* Instrucciones de Unix básicas para el tratamiento de corpus textuales
+* Alineación automática de documentos
+* Creación de corpus paralelos a partir de webs
+* Creación de corpus comparables
+* Creación de corpus comparables a partir de la Wikipedia
+* Búsqueda de segmentos traducidos en corpus comparables
+* Creación de corpus paralelos a partir de la Wikipedia
