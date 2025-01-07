@@ -2,8 +2,8 @@
 * [Corpus paralelos disponibles](https://github.com/mtuoc/tutorials/wiki/Tutorial:-corpus-paralelos-disponibles)
 * [Instrucciones de Unix básicas para el tratamiento de corpus textuales](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Instrucciones-de-Unix-b%C3%A1sicas-para-el-tratamiento-de-corpus-textuales)
 * Alineación automática de documentos
-** [Alineación automática de dos documentos con LF‐Aligner](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Alineaci%C3%B3n-autom%C3%A1tica-de-dos-documentos-con-LF%E2%80%90Aligner)
-** [Alineación automática de documentos con hunalign](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Alineaci%C3%B3n-autom%C3%A1tica-de-documentos-con-hunalign)
+    * [Alineación automática de dos documentos con LF‐Aligner](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Alineaci%C3%B3n-autom%C3%A1tica-de-dos-documentos-con-LF%E2%80%90Aligner)
+    * [Alineación automática de documentos con hunalign](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Alineaci%C3%B3n-autom%C3%A1tica-de-documentos-con-hunalign)
 * Creación de corpus paralelos a partir de webs
 * Creación de corpus comparables
 * Creación de corpus comparables a partir de la Wikipedia
