@@ -1,5 +1,5 @@
 
-* Corpus paralelos disponibles
+* [Corpus paralelos disponibles](https://github.com/mtuoc/tutorials/wiki/Tutorial:-corpus-paralelos-disponibles)
 * Instrucciones de Unix básicas para el tratamiento de corpus textuales
 * Alineación automática de documentos
 * Creación de corpus paralelos a partir de webs
