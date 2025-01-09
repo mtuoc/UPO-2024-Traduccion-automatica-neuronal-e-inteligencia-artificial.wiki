@@ -7,5 +7,5 @@
 * [Creación de corpus paralelos a partir de sitios webs](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3n-de-corpus-paralelos-a-partir-de-sitios-webs)
 * Creación de corpus comparables
 * [Creación de corpus comparables a partir de la Wikipedia](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3n-de-corpus-comparables-a-partir-de-la-Wikipedia)
-* Búsqueda de segmentos traducidos en corpus comparables
+* [Búsqueda de segmentos traducidos en corpus comparables]
 * Creación de corpus paralelos a partir de la Wikipedia
