@@ -6,6 +6,6 @@
     * [Alineación automática de documentos con hunalign](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Alineaci%C3%B3n-autom%C3%A1tica-de-documentos-con-hunalign)
 * [Creación de corpus paralelos a partir de sitios webs](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3n-de-corpus-paralelos-a-partir-de-sitios-webs)
 * Creación de corpus comparables
-* Creación de corpus comparables a partir de la Wikipedia
+* [Creación de corpus comparables a partir de la Wikipedia](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3n-de-corpus-comparables-a-partir-de-la-Wikipedia)
 * Búsqueda de segmentos traducidos en corpus comparables
 * Creación de corpus paralelos a partir de la Wikipedia
