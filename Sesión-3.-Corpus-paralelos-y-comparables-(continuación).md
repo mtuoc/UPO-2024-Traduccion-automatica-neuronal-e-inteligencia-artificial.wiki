@@ -6,6 +6,14 @@ Vamos a realizar esta alineación con ell programa [MTUOC-autoaligner-hunalig](h
 * alineación automática (con hunalign)
 * selección de los segmentos
 
+Vamos a utilizar este programa para alinear los textos que hay en [2023-en-txt.zip](https://github.com/mtuoc/UPO-2024-Traduccion-automatica-neuronal-e-inteligencia-artificial/blob/main/sesion_3/2023-txt-en.zip) y [2023-es-txt.zip](https://github.com/mtuoc/UPO-2024-Traduccion-automatica-neuronal-e-inteligencia-artificial/blob/main/sesion_3/2023-txt-es.zip).
+
+Una vez alineados será interesante eliminar los repetidos. Esto se puede hacer en el terminal de linux (si la alineación se llama alineacion-en-es.txt):
+
+```cat alineacion-en-es.txt | sort | uniq | shuf > alineacion-uniq-en-es.txt```
+
+También lo podemos hacer desde Windows con un programa que tiene una interfaz gráfica sencilla: [MTUOC-deduplicator](https://github.com/mtuoc/MTUOC-deduplicator/releases/tag/v.20250206)
+
 ## 2. Limpieza de corpus
 
 ### 2.1. Introducción
