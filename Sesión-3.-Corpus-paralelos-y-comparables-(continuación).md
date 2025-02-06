@@ -36,6 +36,6 @@ Esta semana os propongo la lectura de dos artículos sobre herramientas que real
 
 ### 2.3. Limpieza de corpus
 
-En el conjunto de herramientas del proyecto MTUOC disponemos de [MTUOC-clean-parallel-corpus](https://github.com/mtuoc/MTUOC-clean-parallel-corpus). Existe una versión ejecutable para Windows que dispone de una interfaz gráfica: 
+En el conjunto de herramientas del proyecto MTUOC disponemos de [MTUOC-clean-parallel-corpus](https://github.com/mtuoc/MTUOC-clean-parallel-corpus). Existe una versión ejecutable para Windows que dispone de una interfaz gráfica: [MTUOC-clean-parallel-corpus.exe](https://github.com/mtuoc/MTUOC-clean-parallel-corpus/releases/download/v.20250206/MTUOC-clean-parallel-corpus.exe) 
 
 Este programa tiene una gran cantidad de opciones diferentes que se pueden configurar fácilmente mediante un archivo yaml.
