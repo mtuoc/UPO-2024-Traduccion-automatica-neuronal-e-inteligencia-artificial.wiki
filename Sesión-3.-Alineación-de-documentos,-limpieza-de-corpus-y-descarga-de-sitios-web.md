@@ -14,4 +14,6 @@ Esta acción se puede llevar a cabo fácilmente con el programa MTUOC-clean-para
 
 # 3. Descarga de sitios web
 
+Finalmente vimos la descarga de sitios web, aunque no finalizamos todo el proceso, ya que nos falta la parte de conversión a texto que veremos en la sesión 4. En el vídeo se explica el proceso de descarga, que también se puede ver en el siguiente tutorial: [https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3n-de-corpus-paralelos-a-partir-de-sitios-webs](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3n-de-corpus-paralelos-a-partir-de-sitios-webs)
+
 
