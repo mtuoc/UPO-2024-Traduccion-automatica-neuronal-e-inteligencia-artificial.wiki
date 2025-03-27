@@ -12,7 +12,7 @@ En la primera sesión vimos una serie de instrucciones de Unix muy útiles para 
 
 # 3. Creación de corpus comparables (y paralelos) a partir de la Wikipedia
 
-Esta parte se puede realizar siguiendo el tutorial: [https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3n-de-corpus-paralelos-a-partir-de-sitios-webs](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3n-de-corpus-paralelos-a-partir-de-sitios-webs)
+Esta parte se puede realizar siguiendo el tutorial: [https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3n-de-corpus-comparables-a-partir-de-la-Wikipedia](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3n-de-corpus-comparables-a-partir-de-la-Wikipedia)
 
 # 4. Búsqueda de segmentos traducidos en corpus comparables
 
