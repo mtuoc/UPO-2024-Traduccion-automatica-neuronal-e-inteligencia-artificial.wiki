@@ -5,3 +5,14 @@
 
 [Tutorial: entrenamiento de modelos de alineación con fast_align para utilizarlos con MTUOC‐server](https://github.com/mtuoc/tutorials/wiki/Tutorial:-entrenamiento-de-modelos-de-alineaci%C3%B3n-con-fast_align-para-utilizarlos-con-MTUOC%E2%80%90server)
 
+## Modelos de traducción libres
+
+[Tutorial: puesta en marcha de motores OpusMT con MTUOC‐server](https://github.com/mtuoc/tutorials/wiki/Tutorial:-puesta-en-marcha-de-motores-OpusMT-con-MTUOC%E2%80%90server)
+
+[Tutorial: puesta en marcha de motores NLLB con MTUOC‐server](https://github.com/mtuoc/tutorials/wiki/Tutorial:-puesta-en-marcha-de-motores-NLLB-con-MTUOC%E2%80%90server)
+
+## Finetuning de modelos de traducción
+
+[MTUOC-finetune-OpusMT](https://github.com/mtuoc/MTUOC-finetune-OpusMT)[MTUOC-finetune-OpusMT](https://github.com/mtuoc/MTUOC-finetune-OpusMT)
+
+[MTUOC-finetune-OpusMT](https://github.com/mtuoc/MTUOC-finetune-OpusMT)[MTUOC-finetune-OpusMT](https://github.com/mtuoc/MTUOC-finetune-OpusMT)
