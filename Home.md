@@ -8,3 +8,4 @@
 
 [Sesión 4. Creación de corpus a partir de la Wikipedia. Búsqueda de segmentos traducidos en corpus comparables](https://github.com/mtuoc/UPO-2024-Traduccion-automatica-neuronal-e-inteligencia-artificial/wiki/Sesi%C3%B3n-4.-Creaci%C3%B3n-de-corpus-a-partir-de-la-Wikipedia.-B%C3%BAsqueda-de-segmentos-traducidos-en-corpus-comparables)
 
+
