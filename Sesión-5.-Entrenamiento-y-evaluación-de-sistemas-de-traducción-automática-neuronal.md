@@ -15,7 +15,7 @@
 
 [MTUOC-finetune-OpusMT](https://github.com/mtuoc/MTUOC-finetune-OpusMT)[MTUOC-finetune-OpusMT](https://github.com/mtuoc/MTUOC-finetune-OpusMT)
 
-[MTUOC-finetune-OpusMT](https://github.com/mtuoc/MTUOC-finetune-OpusMT)[MTUOC-finetune-OpusMT](https://github.com/mtuoc/MTUOC-finetune-OpusMT)
+[MTUOC-finetune-NLLB](https://github.com/mtuoc/MTUOC-finetune-NLLB)[MTUOC-finetune-NLLB](https://github.com/mtuoc/MTUOC-finetune-NLLB)
 
 ## Evaluación de sistemas de traducción automática con métricas automáticas
 
