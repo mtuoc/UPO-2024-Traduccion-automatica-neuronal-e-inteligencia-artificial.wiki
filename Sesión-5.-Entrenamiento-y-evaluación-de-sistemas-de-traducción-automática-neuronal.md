@@ -16,3 +16,18 @@
 [MTUOC-finetune-OpusMT](https://github.com/mtuoc/MTUOC-finetune-OpusMT)[MTUOC-finetune-OpusMT](https://github.com/mtuoc/MTUOC-finetune-OpusMT)
 
 [MTUOC-finetune-OpusMT](https://github.com/mtuoc/MTUOC-finetune-OpusMT)[MTUOC-finetune-OpusMT](https://github.com/mtuoc/MTUOC-finetune-OpusMT)
+
+## Evaluación de sistemas de traducción automática con métricas automáticas
+
+[Tutorial: evaluación de sistemas de TA con métricas automáticas utilizando Mateo]
+
+[sacrebleu](https://github.com/mjpost/sacrebleu)
+
+[COMET](https://unbabel.github.io/COMET/html/index.html)
+
+## Integración de motores de traducción automática MTUOC 
+
+[MTUOC-OmegaT-plugin](https://github.com/mtuoc/MTUOC-OmegaT-plugin)
+
+[MTUOC-Trados-plugin](https://github.com/mtuoc/MTUOC-Trados-plugin)
+
