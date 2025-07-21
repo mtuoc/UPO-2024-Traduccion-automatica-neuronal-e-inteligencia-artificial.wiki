@@ -1,3 +1,7 @@
+[Vídeo de la sesión](https://youtu.be/FHTZr0_MRBU)
+
+
+
 
 [Tutorial: preprocesamiento de corpus paralelos](https://github.com/mtuoc/tutorials/wiki/Tutorial:-preprocesamiento-de-corpus-paralelos)
 
