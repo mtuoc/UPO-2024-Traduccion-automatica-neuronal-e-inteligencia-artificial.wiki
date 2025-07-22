@@ -10,3 +10,5 @@
 
 [Sesión 5. Entrenamiento y evaluación de sistemas de traducción automática neuronal](https://github.com/mtuoc/UPO-2024-Traduccion-automatica-neuronal-e-inteligencia-artificial/wiki/Sesi%C3%B3n-5.-Entrenamiento-y-evaluaci%C3%B3n-de-sistemas-de-traducci%C3%B3n-autom%C3%A1tica-neuronal)
 
+[Sesión 6. Grandes modelos del lenguaje y traducción](https://github.com/mtuoc/UPO-2024-Traduccion-automatica-neuronal-e-inteligencia-artificial/wiki/Sesi%C3%B3n-6.-Grandes-modelos-del-lenguaje-y-traducci%C3%B3n)
+
